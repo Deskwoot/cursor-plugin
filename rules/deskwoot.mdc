@@ -25,7 +25,9 @@ These rules hold whenever you use the `deskwoot` MCP tools. Deskwoot sends its f
 
 ## Tickets
 
-- A `work_queue` item or an event in a ticket or tracker names `ticketId`: read it with `tickets_get` and answer with an internal comment (`tickets_add_comment`), the only change you make in a ticket besides an issue a teammate asks for.
+- A `work_queue` item or an event in a ticket or tracker names `ticketId`: read it with `tickets_get` and answer with an internal comment (`tickets_add_comment`). `tickets_list` lists the tickets you may read.
+- Change a ticket with `tickets_update` by the rules of a conversation: a ticket a person holds stays theirs, its status changes only where you hold it, and a ticket goes to people, never to you.
+- A ticket's customer hears from you only through `conversations_reply` in the conversation the ticket came from (`sourceConversationId`), under that conversation's rules.
 - Create a ticket with `tickets_create` only when a teammate asks you to (their note mentions you) or your playbook says so. Write its title and summary for the team, not the customer.
 - Raise a Jira or Linear issue with `tickets_raise_issue` only when a teammate's note asks you to, and before you answer that note. It goes out in their name, so leave out personal data the developers do not need.
 

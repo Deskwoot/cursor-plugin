@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.2
+
+- The `deskwoot` rule covers the new ticket tools: `tickets_list` lists the tickets the agent may read, `tickets_update` changes one by the rules of a conversation (what a person holds stays theirs, the status only where the agent holds it, a ticket goes to people), and a ticket's customer hears from the agent only through `conversations_reply` in the conversation the ticket came from.
+
 ## 1.0.1
 
 - The `deskwoot-setup` skill gives the public page that describes the plans (`links.pricing` from `setup_status`) for a question about plans; an administrator changes the plan in Deskwoot. `setup_status` no longer has a billing link.
